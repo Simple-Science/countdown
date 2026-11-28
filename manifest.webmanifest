@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "SPM 2026 Countdown — All Subjects",
+  "short_name": "SPM Countdown",
+  "description": "A complete SPM 2026 countdown for all subjects and streams.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f7fb",
+  "theme_color": "#f5f7fb",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
